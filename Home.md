@@ -37,6 +37,9 @@ We use different ways to build this language. In the first phase we can adopt wo
 
 ## Changes/Properties of toki-sin
 
+* Exceptions are not permitted!
+* Word types (noun, adjective, transitive verb, intransitive verb, adverb, preposition, separator) must be exactly defined.
+* Words that can act as separators or prepositions must not act in another part of the word. 
 * Syntax: Fixed constituent order SVO, simple sentences only.
 * Equivalent of predicate _to be_. Proposal: _sama_ -- _waso li sama lili_ meaning “the bird is small”?
 * The number of words should be limited to less than 500. More like even less. There should be very good reasons to add new words.
