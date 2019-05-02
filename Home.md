@@ -4,7 +4,7 @@
 
 Ideas about a new simple language
 
-It is possible to develop a language that is simpler than Esperanto and Toki Pona and yet can serve for simple communication?
+Is it possible to develop a language that is simpler than Esperanto and Toki Pona and yet can serve for simple communication?
 
 To develop this language, it should be done from the beginning and synchronously with one (or more) parser. This can be done in prolog and/or another programming language. Only sentences that pass the parser test are correct sentences.
 We could (at the same time) also go the other way: have a semantic representation and parse/generate between that and the language. Eg Conceptual Dependency theory.
